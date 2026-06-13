@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1f7a7a" />
+  <title>Offline | Prashant Opticals</title>
+  <style>
+    :root {
+      --brand: #1f7a7a;
+      --text: #163333;
+      --muted: #4e6a6a;
+      --bg: #f3fbfa;
+      --panel: #ffffff;
+      --ring: rgba(31, 122, 122, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: "Manrope", "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 20%, #e0f3f1 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, #d5eceb 0%, transparent 46%),
+        var(--bg);
+      padding: 24px;
+    }
+
+    .card {
+      width: min(560px, 100%);
+      background: var(--panel);
+      border: 1px solid var(--ring);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 18px 40px rgba(23, 45, 45, 0.12);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand);
+      background: rgba(31, 122, 122, 0.1);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(22px, 3vw, 30px);
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card" role="main" aria-live="polite">
+    <span class="badge">Offline</span>
+    <h1>No Internet Connection</h1>
+    <p>Please turn on your Wi-Fi or Cellular Data to access the Prashant Opticals dashboard.</p>
+  </main>
+</body>
+
+</html>
